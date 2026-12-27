@@ -70,7 +70,7 @@ uv run pytest
 
 ## Publishing
 
-Releases are cut by manually dispatching the `release` workflow, which gates on
+Releases are cut by manually dispatching the `cut` workflow, which gates on
 CI, builds, and publishes to PyPI via trusted publishing.
 
 ## Tasks
