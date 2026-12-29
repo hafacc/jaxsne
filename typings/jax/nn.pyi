@@ -1,0 +1,3 @@
+from jax import Array
+
+def softmax(x: Array) -> Array: ...
