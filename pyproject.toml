@@ -1,6 +1,6 @@
 [project]
 name = "jaxsne"
-version = "0.3.1"
+version = "0.3.2"
 description = "A library for doing dimensionality reduction with different curvature"
 license = "MIT"
 readme = "README.md"
